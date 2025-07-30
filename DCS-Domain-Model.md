@@ -13,5 +13,18 @@
 - gitAgreedAt
 
 ### 문제(Problem)
+- id
+- content
+- level
+- hint
+- tag
+- registAt
 
 ### 제출(Submit)
+- id
+- id(user)
+- id(problem)
+- answer
+- registAt
+- score
+- feedback
