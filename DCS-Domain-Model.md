@@ -28,5 +28,5 @@
 - registAt
 - score
 - feedback
-- openYn
-- deleteYn
+- isPublic
+- isDeleted
