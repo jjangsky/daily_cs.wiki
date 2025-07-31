@@ -28,3 +28,5 @@
 - registAt
 - score
 - feedback
+- openYn
+- deleteYn
